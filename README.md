@@ -2,7 +2,7 @@
 
 Optics & photonics · Scientific computing · Signal and image analysis
 
-Founder of **[OptiIA Consulting](https://www.optiia-consulting.fr)**. Academic background in the OPTIQ master's programme at Université Côte d’Azur. I work on connecting physical models, measurements and reproducible analysis tools.
+Academic background in the OPTIQ master's programme at Université Côte d’Azur. I work on connecting physical models, measurements and reproducible analysis tools.
 
 ## Projects
 
@@ -36,13 +36,19 @@ New in November 2026: twelve independent Python examples using synthetic data, w
 
 These are portfolio demonstrations, not client case studies. Synthetic metrics and model assumptions are documented in each repository.
 
+## Optical geometry and alignment
+
+New in December 2026: generic optical geometry and alignment examples using synthetic parameters, with reproducible figures and automated tests.
+
+| Repository | Technical scope |
+|---|---|
+| [Microlens geometry](https://github.com/yaghi-ali/microlens-geometry-demo) | Spherical-cap geometry, curvature and paraxial focal estimates with explicit assumptions. |
+| [Gaussian alignment tolerance](https://github.com/yaghi-ali/gaussian-alignment-tolerance-demo) | Gaussian-field overlap and alignment sensitivity on generic synthetic configurations. |
+
 ## Tools and interests
 
 Python · NumPy · SciPy · Matplotlib · Signal processing · Numerical optics · TensorFlow/Keras · Scientific machine learning
 
 ## Contact
 
-- [OptiIA Consulting](https://www.optiia-consulting.fr)
 - [LinkedIn](https://www.linkedin.com/in/ali-yaghi-9a8339266/)
-- contact@optiia-consulting.fr
-
